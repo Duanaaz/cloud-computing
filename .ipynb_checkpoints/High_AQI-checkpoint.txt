@@ -1,0 +1,1 @@
+High AQI cities are: {'Delhi': 320, 'Mumbai': 250}
